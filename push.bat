@@ -21,7 +21,7 @@ if errorlevel 1 (
 )
 
 echo отправление на GitHub..
-git push
+git push -u origin main
 if errorlevel 1 (
     echo ошибка при отправке на GitHub!
     pause
