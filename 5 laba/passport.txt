@@ -1,0 +1,463 @@
+Имя пользователя: student
+
+Имя виртуального компьютера: unbuntu-student
+
+Название и версия ОС: Ubuntu 26.04.1 LTS
+
+Версия ядра: 7.0.0-48-generic
+
+Количество CPU: 2
+
+Объём оперативной памяти:
+
+Размер виртуального диска:   25G
+
+IP-адрес: 10.0.2.15
+
+Текущая дата и время: пн 14 дек 2026 17:30:47 MSK
+
+--- Дополнительно (повышенная сложность) ---
+
+Свободное место на диске (/): 12G
+
+Время работы после загрузки (uptime): up 1 minute
+
+Список запущенных процессов:
+
+     1 systemd
+
+     2 kthreadd
+
+     3 pool_workqueue_release
+
+     4 kworker/R-rcu_gp
+
+     5 kworker/R-sync_wq
+
+     6 kworker/R-kvfree_rcu_reclaim
+
+     7 kworker/R-slub_flushwq
+
+     8 kworker/R-netns
+
+     9 kworker/0:0-cgroup_free
+
+    10 kworker/0:0H-kblockd
+
+    11 kworker/0:1-events
+
+    12 kworker/u8:0-ext4-rsv-conversion
+
+    13 kworker/R-mm_percpu_wq
+
+    14 ksoftirqd/0
+
+    15 rcu_preempt
+
+    16 rcu_exp_par_gp_kthread_worker/0
+
+    17 rcu_exp_gp_kthread_worker
+
+    18 migration/0
+
+    19 kprobe-optimizer
+
+    20 idle_inject/0
+
+    21 cpuhp/0
+
+    22 cpuhp/1
+
+    23 idle_inject/1
+
+    24 migration/1
+
+    25 ksoftirqd/1
+
+    26 kworker/1:0-events
+
+    27 kworker/1:0H-kblockd
+
+    28 kdevtmpfs
+
+    29 kworker/R-inet_frag_wq
+
+    30 rcu_tasks_kthread
+
+    31 rcu_tasks_rude_kthread
+
+    32 kworker/1:1-events
+
+    33 kauditd
+
+    34 khungtaskd
+
+    35 kworker/u8:1-events_freezable_pwr_efficient
+
+    36 oom_reaper
+
+    37 kworker/R-writeback
+
+    38 kworker/u8:2-ext4-rsv-conversion
+
+    39 kcompactd0
+
+    40 ksmd
+
+    41 khugepaged
+
+    42 kworker/R-kblockd
+
+    43 kworker/R-blkcg_punt_bio
+
+    44 kworker/R-kintegrityd
+
+    45 irq/9-acpi
+
+    46 kworker/R-tpm_dev_wq
+
+    47 kworker/R-ata_sff
+
+    48 kworker/R-md_bitmap
+
+    49 kworker/R-md_llbitmap_io
+
+    50 kworker/R-md_llbitmap_unplug
+
+    51 kworker/R-edac-poller
+
+    52 kworker/R-devfreq_wq
+
+    53 watchdogd
+
+    54 kworker/R-quota_events_unbound
+
+    55 kswapd0
+
+    56 ecryptfs-kthread
+
+    57 kworker/R-kthrotld
+
+    58 kworker/R-acpi_thermal_pm
+
+    59 scsi_eh_0
+
+    60 kworker/R-scsi_tmf_0
+
+    61 scsi_eh_1
+
+    62 kworker/R-scsi_tmf_1
+
+    63 kworker/u8:3-events_unbound
+
+    64 kworker/u8:4-loop7
+
+    65 kworker/R-mld
+
+    66 kworker/R-ipv6_addrconf
+
+    67 kworker/R-kstrp
+
+    69 kworker/u9:0
+
+    74 kworker/0:2-events
+
+    75 kworker/0:1H-kblockd
+
+    76 kworker/1:1H-kblockd
+
+    77 kworker/1:2-cgroup_bpf_destroy
+
+    84 kworker/R-charger_manager
+
+    86 kworker/0:3-cgroup_release
+
+   155 kworker/1:3-cgroup_release
+
+   267 scsi_eh_2
+
+   268 kworker/R-scsi_tmf_2
+
+   283 kworker/0:2H-kblockd
+
+   284 kworker/1:2H-kblockd
+
+   289 jbd2/sda2-8
+
+   290 kworker/R-ext4-rsv-conversion
+
+   341 systemd-journal
+
+   381 systemd-oomd
+
+   382 systemd-resolve
+
+   393 systemd-udevd
+
+   394 psimon
+
+   439 kworker/u8:5-events_power_efficient
+
+   440 kworker/u8:6
+
+   692 kworker/R-ttm
+
+   852 avahi-daemon
+
+   864 chronyd-starter
+
+   872 dbus-daemon
+
+   891 networkd-dispat
+
+   897 polkitd
+
+   910 snapd
+
+   915 accounts-daemon
+
+   920 cron
+
+   921 switcheroo-cont
+
+   927 systemd-logind
+
+   929 udisksd
+
+   965 avahi-daemon
+
+   969 rsyslogd
+
+  1015 chronyd
+
+  1043 chronyd
+
+  1047 NetworkManager
+
+  1048 wpa_supplicant
+
+  1107 VBoxService
+
+  1121 ModemManager
+
+  1208 cupsd
+
+  1213 unattended-upgr
+
+  1255 dbus
+
+  1256 dbus
+
+  1257 dbus
+
+  1258 gdm3
+
+  1266 gdm-session-wor
+
+  1283 systemd
+
+  1284 psimon
+
+  1286 (sd-pam)
+
+  1323 dbus-daemon
+
+  1324 pipewire
+
+  1328 gnome-keyring-d
+
+  1337 mpris-proxy
+
+  1338 wireplumber
+
+  1340 pipewire
+
+  1341 pipewire-pulse
+
+  1342 rtkit-daemon
+
+  1358 gdm-wayland-ses
+
+  1369 gnome-session-i
+
+  1380 xdg-document-po
+
+  1384 cups-browsed
+
+  1412 xdg-permission-
+
+  1454 fusermount3
+
+  1572 gcr-ssh-agent
+
+  1573 gnome-session-c
+
+  1574 ssh-agent
+
+  1591 gvfsd
+
+  1602 gvfsd-fuse
+
+  1604 gnome-session-s
+
+  1627 gnome-shell
+
+  1724 at-spi-bus-laun
+
+  1731 dbus-daemon
+
+  1733 at-spi2-registr
+
+  1734 colord
+
+  1766 gnome-shell-cal
+
+  1770 upowerd
+
+  1773 gjs
+
+  1791 ibus-daemon
+
+  1793 gsd-a11y-settin
+
+  1798 gsd-color
+
+  1803 gsd-datetime
+
+  1804 gsd-housekeepin
+
+  1809 gsd-keyboard
+
+  1810 gsd-media-keys
+
+  1816 gsd-power
+
+  1818 gsd-print-notif
+
+  1820 deja-dup-monito
+
+  1825 gsd-rfkill
+
+  1827 gsd-screensaver
+
+  1828 gsd-sharing
+
+  1829 gsd-smartcard
+
+  1830 update-notifier
+
+  1836 gsd-sound
+
+  1837 gsd-usb-protect
+
+  1840 evolution-alarm
+
+  1841 gsd-wwan
+
+  1845 gsd-disk-utilit
+
+  1849 evolution-sourc
+
+  1909 gsd-printer
+
+  1968 ibus-memconf
+
+  1977 ibus-extension-
+
+  1995 ibus-portal
+
+  2020 gjs
+
+  2022 goa-daemon
+
+  2026 localsearch-3
+
+  2031 xdg-desktop-por
+
+  2041 gvfs-udisks2-vo
+
+  2059 evolution-calen
+
+  2069 xdg-desktop-por
+
+  2070 gvfs-goa-volume
+
+  2083 goa-identity-se
+
+  2095 gvfs-gphoto2-vo
+
+  2102 evolution-addre
+
+  2109 gvfs-mtp-volume
+
+  2117 gvfs-afc-volume
+
+  2139 ibus-engine-sim
+
+  2154 power-profiles-
+
+  2194 geoclue
+
+  2230 gvfsd-metadata
+
+  2263 dconf-service
+
+  2287 gvfsd-trash
+
+  2384 gjs
+
+  2386 gnome-control-c
+
+  2437 xdg-desktop-por
+
+  2481 user-session-he
+
+  2539 snapd-desktop-i
+
+  2550 firefox
+
+  2630 crashhelper
+
+  2702 Socket Process
+
+  2712 Xwayland
+
+  2717 gsd-xsettings
+
+  2722 mutter-x11-fram
+
+  2763 ibus-x11
+
+  2764 forkserver
+
+  2788 Privileged Cont
+
+  2797 RDD Process
+
+  2832 snap
+
+  2967 WebExtensions
+
+  2981 Isolated Web Co
+
+  3328 Utility Process
+
+  3337 Web Content
+
+  3344 Web Content
+
+  3362 Web Content
+
+  3565 ptyxis
+
+  3581 ptyxis-agent
+
+  3612 bwrap
+
+  3613 bwrap
+
+  3615 glycin-image-rs
+
+  3621 bash
+
+  3651 ps
